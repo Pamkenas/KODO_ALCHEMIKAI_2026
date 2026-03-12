@@ -1,0 +1,408 @@
+Hi, i need website requeirments:
+HTML/CSS
+The website:
+
+Normal font Intern
+Other font Playfair Display
+
+Nav/Hero section has bg color #F8F5F3
+
+Over The navbar black promo:
+FREE WORLDWIDE SHIPPING DELIVERY OVER $300 , on the right X to close it ( the x is aligned with shopping icon)
+
+Navbar has (Space) ABOUT LOOKBOOK ( big space) LOGO ( big Space) SearchIcon AcoountIcon ShoppingBagIcon (Space)
+Logo width: 340x30
+First word is on left by 125px, next 235px, logo 718px, icon 1595px, icon 1683px, icon 1771px all center by center
+
+so make it universal, the last icon is by side with same 140px on right
+
+Bottom Nav has NEW IN, FURNITURES, LIGHTS, RUGS, DECOR, ACCESSORIES
+The first nav text has 506px by left
+
+The navbar and under nav is perfectly centered verticaly
+
+The navbar and under nav has no line in it, but after bottm nav it has 1px line
+
+Now the HERO
+
+text:
+On left theres text: We offering you the best home decor products & items for a dream home ( by uppercase )
+text splits to 4 lines
+1. WE OFFERING YOU THE
+2. BEST HOME DECOR
+3. PRODUCTS & ITEMS FOR
+4. A DREAM HOME
+
+( dont include the numbers)
+
+LEFT 125px, height 400px, width 984px, top 320px, size 80px line height 100px, weight 600, font Playfair Display
+On bottm with space there button: EXPLORE OUR PRODUCTS, no infill just oulines 
+the space between the text and button is by web top 800px
+On right theres two images, one small other big , the tops of images are cutted like sharp eggs
+
+the button is 80px over hero end and the all hero ends there with sticked on bottom images
+leave the hero height as said 
+
+and sticked to the hero bottom
+
+The image sizes are
+big:
+width: 530;
+height: 772;
+top: 241px;
+left: 1265px;
+angle: 0 deg;
+opacity: 1;
+small:
+width: 249;
+height: 363;
+top: 650px;
+left: 976px;
+angle: 0 deg;
+opacity: 1;
+
+Don;t make your own thingies make everything by istructions 
+small image: small.jpeg , big: big.jpeg
+logo: 
+
+width: 205px;
+height: 30px;
+top: -0.25px;
+left: 136.83px;
+angle: 0 deg;
+opacity: 1;
+border-width: 1.5px;
+
+And make 
+
+its the text: .INTERIOR
+
+the small image is unde the word for the big one is on his right and height is bigger than texts, leave everything by their sizes
+
+Second HERO
+
+Has 3 text things
+
+first
+
+FIND
+Unique & Modern
+Products
+
+A considered line of versatile products designed to work in every room
+
+second
+
+BUY
+Expretly Vetted 
+Quality
+
+Beautiful, durable materials selected for a lover impact and longer lifespan
+
+third
+
+COLLECT
+Delivery At Your door
+
+Support, guidance, and original content to help you organize with intention
+
+( instructions:
+
+the spaces are by 180px 
+
+all text are centered by center 
+
+first text:
+font-family: Inter;
+font-weight: 400;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+text-transform: uppercase;
+
+
+second text: with 6px space
+font-family: Playfair Display;
+font-weight: 600;
+font-size: 32px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+font-variant-numeric-figure: lining-nums;
+font-variant-numeric-spacing: proportional-nums;
+
+and the description with 20px spacing
+
+font-family: Inter;
+font-weight: 400;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 28px;
+letter-spacing: 0%;
+text-align: center;
+
+color #665244
+
+After this 128px space
+
+on the left theres text:
+
+New Arrivals (⁵⁶)
+space (32px)
+We’ve designed and curated pieces that are a cut above your average home goods, because when you level up your everyday objects, you elevate your daily rituals.
+space (40px)
+VIEW ALL ( with underline )
+
+the text block is 125px on left 
+
+the text is centered of block on image carrusel but horizontaly on in middle of page it needs to be by left 125px
+
+78px space after text to carrusel
+now working carrusel:
+
+4 images 
+
+image info:
+width: 340;
+height: 420;
+angle: 0 deg;
+opacity: 1;
+
+under image text
+on left: Arm Sofas
+on right: $45.80
+
+
+left:
+font-family: Inter;
+font-weight: 500;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+right:
+font-family: Inter;
+font-weight: 400;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: right;
+text-transform: uppercase;
+
+the images go thru page and the left page under not over 
+the line starts by first image start
+to third image end then theres two < > for srolling carrusel
+
+images:
+image1.jpeg
+image2.jpeg
+image3.jpeg
+image4.jpeg
+theres tab black and lines background is gray
+
+make if monitor is bigger rez it would look good the hero would be centered, and new arrival block too, the bg is #FCFBFA after hero
+
+
+now other hero:
+
+centered text:
+
+Shop By Category
+
+font-family: Inter;
+font-weight: 400;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+text-transform: uppercase;
+
+space 64px
+Treandy Sofa Set
+space
+Minimal & Modern Chairs
+space 48px
+Accesories For Room
+space 48px
+Kitchen Items
+space 48px
+Outdoor Decor
+space 72px
+See More(with underline)
+
+
+theres by sides images
+
+same sharp egg,
+width: 350;
+height: 389;
+top: 2329px;
+left: 181px;
+angle: 0 deg;
+opacity: 1;
+
+the images and the text needs to be perfectly entered horizontaly, bg color is #F8F5F3
+
+now 50px space and theres image meet show
+top left 
+width: 1177;
+height: 511;
+top: 24px;
+left: 32px;
+angle: 0 deg;
+opacity: 1;
+border-radius: 30px;
+
+
+top right:
+
+width: 648.001953125;
+height: 356;
+top: 24.04px;
+left: 1234px;
+angle: 0 deg;
+opacity: 1;
+
+left bottom
+width: 652;
+height: 622;
+top: 570px;
+left: 32px;
+angle: 0 deg;
+opacity: 1;
+border-radius: 30px;
+
+bottom in middle theres text:
+We Provide best handpicked home decor
+font-family: Playfair Display;
+font-weight: 600;
+font-size: 70px;
+leading-trim: NONE;
+line-height: 80px;
+letter-spacing: 0%;
+text-align: center;
+font-variant-numeric-figure: lining-nums;
+font-variant-numeric-spacing: proportional-nums;
+
+space 100px text:
+Explore our Products
+
+font-family: Inter;
+font-weight: 500;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 5%;
+text-align: center;
+text-transform: uppercase;
+color #A89C93
+
+bottom right image
+width: 648;
+height: 777;
+top: 414.62px;
+left: 1240px;
+angle: 0 deg;
+opacity: 1;
+border-radius: 30px;
+
+
+make them extendable by size when website is going to be bigger by size APLLT THIS RULE TO EVERYTHING
+
+
+now footer
+
+color black
+its splitted by two parts
+
+left
+
+space 62px
+Subscribe to reCeive grape news & offers
+space 31px
+splace holder with 
+Enter your email
+width: 497;
+height: 66.30335235595703;
+top: 1342.01px;
+left: 170px;
+angle: 0 deg;
+opacity: 1;
+space 15px
+
+there cubix with round corners
+and text 
+I've read the Privacy Policy and I consent to Halal Interior 
+sending me marketing communications
+space 85px
+
+4 grid 1 row
+
+Instagram | Facebook | Pinterest | Twitter
+font-family: Inter;
+font-weight: 400;
+font-size: 12px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-transform: uppercase;
+
+grid height 55px width 180px
+theres 4 of them connected to middle splitting line
+
+space 35px
+
+US flag icon  United States ( down arror, only the tip)
+space 35px
+
+there line with goes thru all footer
+width: 1670;
+height: 0px;
+top: 1685.23px;
+left: 125px;
+angle: 0 deg;
+opacity: 1;
+border-width: 1px;
+
+margin left and right by 125px
+
+text under the line 
+space 39px
+© 2021 ChiranjitH.com. All rights reserved.
+space 39px
+
+
+All text color is #A89C93
+
+
+now right side
+
+theres 4 collums of faq
+
+
+ALL PRODUCTS		PRIVACY POLICY			ABOUT US		BLOG
+BEST PRODUCTS		ORDER ONLINE			OUR PROMISE		REVIEWS
+NEW ARRIVALS		CONTACT US			MY ACCOUNT		PRIVACY POLICY
+LOWEST PRICES		RETURNS & CLAIMS					LOOKBOOK
+DELIVERY
+
+
+space 90px
+
+the line which is by 4 grid top to right same 125 left not the ending line
+
+theres text:
+with is center center by left grid line and ending line 
+
+We Accept: Icons Amazon pay, Apple pay, Google pay, JCB, Mastercard, Visa
+
+
+after ending line with ownership text on right thees text 
+
+Privacy Policy | Terms of Use
+

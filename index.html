@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>.INTERIOR</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       PROMO BAR
+  ═══════════════════════════════════════════ -->
+  <div class="promo-bar" id="promoBar">
+    <span class="promo-text">Free Worldwide Shipping Delivery Over $300</span>
+    <button class="promo-close" id="promoClose" aria-label="Close">&#x2715;</button>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════
+       NAV + HERO  (shared bg #F8F5F3)
+  ═══════════════════════════════════════════ -->
+  <div class="nav-hero-bg">
+
+    <!-- TOP NAVBAR -->
+    <nav class="top-navbar">
+
+      <a class="nav-link nav-about"    href="#">About</a>
+      <a class="nav-link nav-lookbook" href="#">Lookbook</a>
+
+      <!-- LOGO — centered, 206×32 SVG -->
+      <a class="nav-logo" href="#" aria-label=".Interior Home">
+        <img src="images/logo.png" alt=".Interior" width="206" height="32" />
+      </a>
+
+      <!-- SEARCH — center at 316px from right -->
+      <button class="nav-icon nav-icon-search" aria-label="Search">
+        <svg class="icon" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="7"/>
+          <line x1="16.5" y1="16.5" x2="22" y2="22"/>
+        </svg>
+      </button>
+
+      <!-- ACCOUNT — center at 228px from right -->
+      <button class="nav-icon nav-icon-account" aria-label="Account">
+        <svg class="icon" viewBox="0 0 24 24">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+          <circle cx="12" cy="7" r="4"/>
+        </svg>
+      </button>
+
+      <!-- BAG — center at 140px from right -->
+      <button class="nav-icon nav-icon-bag" aria-label="Shopping Bag">
+        <svg class="icon" viewBox="0 0 24 24">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 0 1-8 0"/>
+        </svg>
+      </button>
+
+    </nav>
+
+    <!-- BOTTOM NAVBAR — first item at 506px, 1px line below -->
+    <nav class="bottom-navbar">
+      <ul class="bottom-nav-list">
+        <li><a href="#" class="active">New In</a></li>
+        <li><a href="#">Furnitures</a></li>
+        <li><a href="#">Lights</a></li>
+        <li><a href="#">Rugs</a></li>
+        <li><a href="#">Decor</a></li>
+        <li><a href="#">Accessories</a></li>
+      </ul>
+    </nav>
+
+    <!-- ════════════════ HERO 1 ════════════════ -->
+    <section class="hero-section">
+
+      <!-- FIX: hero-inner centers content on wider monitors -->
+      <div class="hero-inner">
+
+        <!-- TEXT: left 125px | top 320px from page (140px in hero) | 984×400 | Playfair 80/100/600 uppercase -->
+        <div class="hero-text">
+          WE OFFERING YOU THE<br>
+          BEST HOME DECOR<br>
+          PRODUCTS &amp; ITEMS FOR<br>
+          A DREAM HOME
+        </div>
+
+        <!-- BUTTON: top 800px from page (620px in hero) | left 125px | outline only -->
+        <div class="hero-cta">
+          <a href="#" class="btn-outline">Explore Our Products</a>
+        </div>
+
+        <!-- BIG IMAGE: 530×772 | top 241px from page (61px in hero) | left 1265px | sharp egg -->
+        <div class="hero-img-big">
+          <img src="images/big.jpeg" alt="Interior"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+          <div class="ph-big" style="display:none"></div>
+        </div>
+
+        <!-- SMALL IMAGE: 249×363 | top 650px from page (470px in hero) | left 976px | sharp egg -->
+        <div class="hero-img-small">
+          <img src="images/small.jpeg" alt="Interior detail"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+          <div class="ph-small" style="display:none"></div>
+        </div>
+
+      </div><!-- /hero-inner -->
+    </section>
+
+  </div><!-- /nav-hero-bg -->
+
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 2 — FIND / BUY / COLLECT
+       bg #FCFBFA | 3 cols | 180px gap | centered
+  ═══════════════════════════════════════════ -->
+  <section class="section-features">
+
+    <div class="feature-col">
+      <p class="feature-step">Find</p>
+      <h3 class="feature-title">Unique &amp; Modern<br>Products</h3>
+      <p class="feature-desc">A considered line of versatile products designed to work in every room</p>
+    </div>
+
+    <div class="feature-col">
+      <p class="feature-step">Buy</p>
+      <h3 class="feature-title">Expertly Vetted<br>Quality</h3>
+      <p class="feature-desc">Beautiful, durable materials selected for a lower impact and longer lifespan</p>
+    </div>
+
+    <div class="feature-col">
+      <p class="feature-step">Collect</p>
+      <h3 class="feature-title">Delivery At<br>Your Door</h3>
+      <p class="feature-desc">Support, guidance, and original content to help you organize with intention</p>
+    </div>
+
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       NEW ARRIVALS + CAROUSEL
+       128px below features | bg #FCFBFA
+  ═══════════════════════════════════════════ -->
+  <section class="section-arrivals">
+    <div class="arrivals-inner">
+    <div class="arrivals-row">
+
+      <!-- TEXT BLOCK: margin-left 125px -->
+      <div class="arrivals-text">
+        <h2 class="arrivals-heading">New Arrivals <sup>56</sup></h2>
+        <p class="arrivals-desc">We've designed and curated pieces that are a cut above your average home goods, because when you level up your everyday objects, you elevate your daily rituals.</p>
+        <a class="arrivals-viewall" href="#">View All</a>
+      </div>
+
+      <!-- CAROUSEL: 78px from text, 4 cards 340×420 -->
+      <div class="carousel-wrapper">
+        <div class="carousel-track-outer">
+          <div class="carousel-track" id="carouselTrack">
+
+            <div class="carousel-card">
+              <div class="carousel-img">
+                <img src="images/caru1.png" alt="Arm Sofas"
+                     onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+                <div class="carousel-ph carousel-ph-1" style="display:none"></div>
+              </div>
+              <div class="carousel-label">
+                <span class="carousel-name">Arm Sofas</span>
+                <span class="carousel-price">$45.80</span>
+              </div>
+            </div>
+
+            <div class="carousel-card">
+              <div class="carousel-img">
+                <img src="images/caru2.png" alt="Arm Sofas"
+                     onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+                <div class="carousel-ph carousel-ph-2" style="display:none"></div>
+              </div>
+              <div class="carousel-label">
+                <span class="carousel-name">Arm Sofas</span>
+                <span class="carousel-price">$45.80</span>
+              </div>
+            </div>
+
+            <div class="carousel-card">
+              <div class="carousel-img">
+                <img src="images/caru3.png" alt="Arm Sofas"
+                     onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+                <div class="carousel-ph carousel-ph-3" style="display:none"></div>
+              </div>
+              <div class="carousel-label">
+                <span class="carousel-name">Arm Sofas</span>
+                <span class="carousel-price">$45.80</span>
+              </div>
+            </div>
+
+            <div class="carousel-card">
+              <div class="carousel-img">
+                <img src="images/caru4.png" alt="Arm Sofas"
+                     onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+                <div class="carousel-ph carousel-ph-4" style="display:none"></div>
+              </div>
+              <div class="carousel-label">
+                <span class="carousel-name">Arm Sofas</span>
+                <span class="carousel-price">$45.80</span>
+              </div>
+            </div>
+
+          </div><!-- /carousel-track -->
+        </div><!-- /carousel-track-outer -->
+
+        <!-- CONTROLS: line (3 images = 1060px) then < > -->
+        <div class="carousel-controls">
+          <div class="carousel-progress">
+            <div class="carousel-tab" id="carouselTab"></div>
+          </div>
+          <div class="carousel-arrows">
+            <button class="carousel-arrow" id="prevBtn" aria-label="Previous" disabled>&#8249;</button>
+            <button class="carousel-arrow" id="nextBtn" aria-label="Next">&#8250;</button>
+          </div>
+        </div>
+
+      </div><!-- /carousel-wrapper -->
+    </div><!-- /arrivals-row -->
+    </div><!-- /arrivals-inner -->
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       SHOP BY CATEGORY
+       bg #F8F5F3 | side egg images | centered
+  ═══════════════════════════════════════════ -->
+  <section class="section-category">
+
+    <!-- Left egg image: 350×389 -->
+    <div class="cat-egg cat-egg-left">
+      <img src="images/left.png" alt="Category"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+      <div class="cat-egg-ph" style="display:none"></div>
+    </div>
+
+    <!-- Center text column -->
+    <div class="cat-text-col">
+      <p class="cat-heading">Shop By Category</p>
+      <p class="cat-item first"><span class="cat-name">Trendy Sofa Set</span><span class="cat-count">(60)</span></p>
+      <p class="cat-item"><span class="cat-name">Minimal &amp; Modern Chairs</span><span class="cat-count">(99)</span></p>
+      <p class="cat-item"><span class="cat-name">Accessories For Room</span><span class="cat-count">(85)</span></p>
+      <p class="cat-item"><span class="cat-name">Kitchen Items</span><span class="cat-count">(85)</span></p>
+      <p class="cat-item"><span class="cat-name">Outdoor Decor</span><span class="cat-count">(85)</span></p>
+      <a class="cat-see-more" href="#">See More</a>
+    </div>
+
+    <!-- Right egg image: 350×389 -->
+    <div class="cat-egg cat-egg-right">
+      <img src="images/right.png" alt="Category"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+      <div class="cat-egg-ph" style="display:none"></div>
+    </div>
+
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       IMAGE COLLAGE — 50px below category
+       4 images at exact positions (1920px reference)
+  ═══════════════════════════════════════════ -->
+  <section class="section-collage">
+    <div class="collage-inner">
+
+      <!-- Top-left: 1177×511, top:24, left:32, radius:30 -->
+      <div class="col-img-tl">
+        <img src="images/topl.png" alt=""
+             onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+        <div class="col-ph col-ph-1" style="display:none"></div>
+      </div>
+
+      <!-- Top-right: 648×356, top:24, left:1234, radius:30 -->
+      <div class="col-img-tr">
+        <img src="images/topr.png" alt=""
+             onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+        <div class="col-ph col-ph-2" style="display:none"></div>
+      </div>
+
+      <!-- Bottom-left: 652×622, top:570, left:32, radius:30 -->
+      <div class="col-img-bl">
+        <img src="images/botl.png" alt=""
+             onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+        <div class="col-ph col-ph-3" style="display:none"></div>
+      </div>
+
+      <!-- Bottom-right: 648×777, top:414, left:1240, radius:30 -->
+      <div class="col-img-br">
+        <img src="images/botr.png" alt=""
+             onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+        <div class="col-ph col-ph-4" style="display:none"></div>
+      </div>
+
+      <!-- Center text (FIX: italic Playfair heading) -->
+      <div class="col-center-text">
+        <h2 class="col-heading">We Provide best<br>handpicked home<br>decor</h2>
+        <p class="col-sub">Explore our Products</p>
+      </div>
+
+    </div><!-- /collage-inner -->
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER — bg #000
+  ═══════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-main">
+
+        <!-- ── LEFT ── -->
+        <div class="footer-left">
+
+          <p class="footer-subscribe-title">Subscribe to receive great news &amp; offers</p>
+
+          <div class="footer-email-wrap">
+  <input class="footer-email-input" type="email" placeholder="Enter your email" />
+  <button class="footer-email-btn" aria-label="Subscribe">&#8594;</button>
+</div>
+
+          <div style="margin-top:15px;">
+            <label class="footer-checkbox-row">
+              <input type="checkbox" class="footer-checkbox" />
+              <span class="footer-checkbox-label">I've read the Privacy Policy and I consent to Halal Interior sending me marketing communications</span>
+            </label>
+          </div>
+
+          <!-- Social 4-grid — stretches to vertical line, same height as right line -->
+          <div class="footer-socials">
+            <a class="footer-social-item" href="#">Instagram</a>
+            <a class="footer-social-item" href="#">Facebook</a>
+            <a class="footer-social-item" href="#">Pinterest</a>
+            <a class="footer-social-item" href="#">Twitter</a>
+          </div>
+
+          <!-- Flag / Region -->
+          <div class="footer-region">
+            <span class="footer-flag">🇺🇸</span>
+            <span>United States</span>
+            <span class="footer-chevron">&#8964;</span>
+          </div>
+
+          <div class="footer-region-spacer"></div>
+
+        </div><!-- /footer-left -->
+
+        <!-- ── VERTICAL DIVIDER — from top to end line ── -->
+        <div class="footer-vline"></div>
+
+        <!-- ── RIGHT ── -->
+        <div class="footer-right">
+
+          <!-- 4 FAQ columns -->
+          <div class="footer-faq">
+
+            <div class="footer-faq-col">
+              <a href="#" class="col-header">All Products</a>
+              <a href="#">Best Products</a>
+              <a href="#">New Arrivals</a>
+              <a href="#">Lowest Prices</a>
+              <a href="#">Delivery</a>
+            </div>
+
+            <div class="footer-faq-col">
+              <a href="#" class="col-header">Privacy Policy</a>
+              <a href="#">Order Online</a>
+              <a href="#">Contact Us</a>
+              <a href="#">Returns &amp; Claims</a>
+            </div>
+
+            <div class="footer-faq-col">
+              <a href="#" class="col-header">About Us</a>
+              <a href="#">Our Promise</a>
+              <a href="#">My Account</a>
+            </div>
+
+            <div class="footer-faq-col">
+              <a href="#" class="col-header">Blog</a>
+              <a href="#">Reviews</a>
+              <a href="#">Privacy Policy</a>
+              <a href="#">Lookbook</a>
+            </div>
+
+          </div><!-- /footer-faq -->
+
+          <!-- Line below FAQ, 90px space -->
+          <div class="footer-right-line"></div>
+
+          <!-- Payment icons -->
+          <div class="footer-payment">
+            <span class="footer-payment-label">We Accept:</span>
+            <span class="pay-icon">Amazon Pay</span>
+            <span class="pay-icon">Apple Pay</span>
+            <span class="pay-icon">Google Pay</span>
+            <span class="pay-icon">JCB</span>
+            <span class="pay-icon">Mastercard</span>
+            <span class="pay-icon">Visa</span>
+          </div>
+
+        </div><!-- /footer-right -->
+      </div><!-- /footer-main -->
+
+      <!-- Divider line — 125px margins each side -->
+      <div class="footer-divider"></div>
+
+      <!-- Bottom: copyright left | legal right -->
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2021 ChiranjitH.com. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <span class="sep">|</span>
+          <a href="#">Terms of Use</a>
+        </div>
+      </div>
+
+    </div><!-- /footer-inner -->
+  </footer>
+
+
+  <!-- ═══════════════════════════════════════════
+       SCRIPTS
+  ═══════════════════════════════════════════ -->
+  <script>
+
+    /* Promo close */
+    document.getElementById('promoClose').addEventListener('click', function () {
+      document.getElementById('promoBar').classList.add('hidden');
+    });
+
+    /* Carousel */
+    (function () {
+      const track   = document.getElementById('carouselTrack');
+      const tab     = document.getElementById('carouselTab');
+      const prevBtn = document.getElementById('prevBtn');
+      const nextBtn = document.getElementById('nextBtn');
+      const total   = 4;
+      const cardW   = 340;
+      const gap     = 20;
+      let   cur     = 0;
+
+      function update() {
+        track.style.transform = `translateX(-${cur * (cardW + gap)}px)`;
+        tab.style.left = `${(cur / (total - 1)) * 75}%`;
+        prevBtn.disabled = cur === 0;
+        nextBtn.disabled = cur === total - 1;
+      }
+
+      prevBtn.addEventListener('click', () => { if (cur > 0)         { cur--; update(); } });
+      nextBtn.addEventListener('click', () => { if (cur < total - 1) { cur++; update(); } });
+
+      update();
+    })();
+
+  </script>
+</body>
+</html>
